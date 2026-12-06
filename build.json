@@ -75,25 +75,25 @@
   }
  },
  "base_url": "https://yanagi-uchi.github.io/server-cost-notes",
- "build_id": "a072c5378eb9fa0f",
+ "build_id": "3d21d30e0ad64553",
  "env": "PUBLIC",
  "files": {
   ".nojekyll": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-  "404.html": "1bbea3ae894b988c5de2e2b2e62df63afe279a871fb48fdee327d5ad6e3d8315",
-  "a/server-total-cost-3y/index.html": "515777a6e4db28b4b68f563dd89db2d25e5d1ef75f976d3192555bdaca710d40",
-  "about/index.html": "9b1751bbe0552fa8ddbad525fc6822420255af3e0f51f4544281a4735ec707cf",
-  "ad-policy/index.html": "949a932e09dcc5413b9e83e5c3c37575124eba00c68c2abc6320c74a413adf5a",
+  "404.html": "7cb5541c6e2ad36bee2de7c0215b41aac12bd31fd228b6c9450752409eec835e",
+  "a/server-total-cost-3y/index.html": "b6ab20cf9222c8c5c16a7ab206110b93f356fad943dfe2c709edd30ca5499c67",
+  "about/index.html": "14eab46a1f342f97101cc142e745cd53c476457f8d45d8486ca8c3b592f0f180",
+  "ad-policy/index.html": "c5c77609ed8f083a7f459c3b6139d75c9ccbbbe210a8595e29a133967cfccc50",
   "assets/config.js": "83a0a0b18e44f121c9eb0a5014145125592c62795b6a0b350c79747f7e8fc1f3",
   "assets/prices.json": "7a7295538c3418a79f95d78fe08f59e75e1979aa733091caee0dd9c4cb97e5ca",
   "assets/style.css": "e8b37263e2147529ab59fd2c755121553f582165ba542e217b79142cc5351ef2",
   "assets/t.js": "64d184c63a26e9b6ff8f1d16dcc4b5568f622f45670b51c5efb371099c37cf0f",
   "assets/tools/total-cost.js": "9132c552e7b01a91f3ad1bcb5c3611d409a676e88ca45baf32c2ca7f48829f34",
-  "changelog/index.html": "307882e9db2a92c96ab36028f21ae8ac8ee04a096f09f48fca6fe273b11a81e2",
-  "index.html": "d4882cbde9efea80856e0200eaa8facb245d5a2fd85c99187f841da18b774442",
-  "privacy/index.html": "ce44f53cf8893cef88ab1ba9186af7a26240d7eb50ee30c622b15b7acf61092f",
+  "changelog/index.html": "36f0db53a77a80f975fa2c858a02869646098b339774e5c7979350ac270a263e",
+  "index.html": "5a9ee73dc5e6e4ca3b08fbba653ff0f443ce3a28db4652a29d960875d4dcebca",
+  "privacy/index.html": "4363633c6de0cc9a35924209d874c8c5cad09baead6358d7cd552b76f575c5c9",
   "robots.txt": "192d198a2e7b50db836d629ee92d06f9ee61ad9d18945ccf70461a37fe8b0155",
   "sitemap.xml": "896df4a0ceede29dfd9cb10f9803470636c61e9bb725b8aeb5b2b5a319a2067e",
-  "tools/total-cost/index.html": "7232930c453a61d6b91e3426d4a35be15446090443a608d1d8057bc6700b5f8e"
+  "tools/total-cost/index.html": "6d48d4f95d0470dd7b9e9dce3e559cc1d118e5fea9404b52a457d3f2b3184929"
  },
  "prices": {
   "current": [
