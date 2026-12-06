@@ -1,0 +1,113 @@
+{
+ "articles": {
+  "server-001": {
+   "cited": [
+    "xserver-price",
+    "conoha-wing-pricing",
+    "xserver-price",
+    "conoha-wing-pricing",
+    "xserver-price",
+    "conoha-wing-pricing",
+    "xserver-price",
+    "conoha-wing-pricing",
+    "xserver-price",
+    "conoha-wing-pricing",
+    "xserver-price",
+    "conoha-wing-pricing",
+    "xserver-price",
+    "xserver-faq-cancel-fee",
+    "conoha-wing-pricing",
+    "xserver-manual-autopay",
+    "conoha-wing-pricing",
+    "xserver-manual-autopay",
+    "conoha-wing-pricing",
+    "xserver-price",
+    "conoha-wing-pricing",
+    "xserver-price",
+    "conoha-wing-pricing",
+    "conoha-wing-pricing",
+    "conoha-wing-pricing",
+    "xserver-price",
+    "conoha-wing-pricing",
+    "xserver-faq-cancel-fee",
+    "conoha-wing-pricing",
+    "conoha-wing-pricing",
+    "xserver-manual-autopay",
+    "xserver-price",
+    "conoha-wing-pricing",
+    "xserver-faq-cancel-fee",
+    "conoha-wing-pricing",
+    "conoha-wing-pricing",
+    "xserver-manual-autopay",
+    "conoha-wing-pricing",
+    "xserver-price",
+    "xserver-faq-cancel-before",
+    "xserver-price",
+    "conoha-wing-pricing",
+    "conoha-wing-pricing",
+    "xserver-manual-autopay",
+    "xserver-price",
+    "conoha-wing-pricing",
+    "xserver-faq-cancel-fee",
+    "xserver-manual-autopay",
+    "xserver-faq-cancel-before"
+   ],
+   "links": [],
+   "offers": [
+    [
+     "xserver",
+     "NONE"
+    ],
+    [
+     "conoha-wing",
+     "NONE"
+    ]
+   ],
+   "path": "a/server-total-cost-3y/index.html",
+   "sources": [
+    "xserver-price",
+    "conoha-wing-pricing",
+    "xserver-faq-cancel-fee",
+    "xserver-manual-autopay",
+    "xserver-faq-cancel-before"
+   ],
+   "url_path": "a/server-total-cost-3y/"
+  }
+ },
+ "base_url": "https://yanagi-uchi.github.io/server-cost-notes",
+ "build_id": "475bd7b08150019b",
+ "env": "PUBLIC",
+ "files": {
+  ".nojekyll": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "404.html": "55095ef185b2b034829073db9f7e52b342441b26258adf256aa961b2a495f97e",
+  "a/server-total-cost-3y/index.html": "0aade4edfbc770558592133ea0ac6e708f4600f497172250a75eba6c55fe492c",
+  "about/index.html": "e4bc51ee12f54ee83de43b4c7c52a9c12fd67885a2842b1b7d5f59191647bcaf",
+  "ad-policy/index.html": "30d6c0a351d7d46b007d4ffa6a09e55136ba1dabcbe3e611a338c62819345665",
+  "assets/config.js": "83a0a0b18e44f121c9eb0a5014145125592c62795b6a0b350c79747f7e8fc1f3",
+  "assets/prices.json": "7a7295538c3418a79f95d78fe08f59e75e1979aa733091caee0dd9c4cb97e5ca",
+  "assets/style.css": "e8b37263e2147529ab59fd2c755121553f582165ba542e217b79142cc5351ef2",
+  "assets/t.js": "64d184c63a26e9b6ff8f1d16dcc4b5568f622f45670b51c5efb371099c37cf0f",
+  "assets/tools/total-cost.js": "9132c552e7b01a91f3ad1bcb5c3611d409a676e88ca45baf32c2ca7f48829f34",
+  "changelog/index.html": "4051153de6c62ee52554b5c747e86c55ea82bd17e680d3301d13f201bec519b7",
+  "index.html": "70f7a3e30686e3135557f37afea8ce9db0303522d42000d70aa2a84a1b4890bd",
+  "privacy/index.html": "fdfdb21e413761ee839bac2dfb5f4ec6020d99d46355e6374a736a3e7228713d",
+  "robots.txt": "192d198a2e7b50db836d629ee92d06f9ee61ad9d18945ccf70461a37fe8b0155",
+  "sitemap.xml": "896df4a0ceede29dfd9cb10f9803470636c61e9bb725b8aeb5b2b5a319a2067e",
+  "tools/total-cost/index.html": "122a216aee8d94bc94d035fff17d1dc82edc442219b7082a41658fd99a97b08d"
+ },
+ "prices": {
+  "current": [
+   "conoha-basic-12",
+   "conoha-basic-36",
+   "xserver-std-12",
+   "xserver-std-36"
+  ],
+  "hidden": [],
+  "next_expiry": "2026-12-20"
+ },
+ "schema": "affiliate-desk-build/1",
+ "site_id": "server",
+ "tools": [
+  "tools/total-cost/index.html"
+ ]
+}
