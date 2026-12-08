@@ -225,7 +225,7 @@
   }
  },
  "base_url": "https://yanagi-uchi.github.io/server-cost-notes",
- "build_id": "6e5873a0624d86df",
+ "build_id": "c8abef936a66ac35",
  "env": "PUBLIC",
  "files": {
   ".nojekyll": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
@@ -237,7 +237,7 @@
   "assets/config.js": "83a0a0b18e44f121c9eb0a5014145125592c62795b6a0b350c79747f7e8fc1f3",
   "assets/prices.json": "a035bbb79acf71c475baa146b0be806f55f390c5068f8e41e7f44a5c135b5117",
   "assets/style.css": "e8b37263e2147529ab59fd2c755121553f582165ba542e217b79142cc5351ef2",
-  "assets/t.js": "64d184c63a26e9b6ff8f1d16dcc4b5568f622f45670b51c5efb371099c37cf0f",
+  "assets/t.js": "053c839896f239f36a0a66fe93b20a6c2225b04c2b76834563dc315acfc5bce5",
   "assets/tools/total-cost.js": "9132c552e7b01a91f3ad1bcb5c3611d409a676e88ca45baf32c2ca7f48829f34",
   "changelog/index.html": "32eec69261003f9d60dbc2f0bde91dc7d3f5ae9d77d072f0920639bdb1332d0c",
   "index.html": "5abe9248db9d8d0d24eee264a9808ec948154e6748facbe422f2372d63d505fe",
