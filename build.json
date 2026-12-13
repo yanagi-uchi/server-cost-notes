@@ -359,18 +359,18 @@
   }
  },
  "base_url": "https://yanagi-uchi.github.io/server-cost-notes",
- "build_id": "d6dd19e5643e5c0d",
+ "build_id": "cefe15305166b405",
  "env": "PUBLIC",
  "files": {
   ".nojekyll": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
   "404.html": "431859b345febfe45986c63d7e25d519be9ac57f83f17e06d417f0a98a78ff7b",
-  "a/server-contract-renewal/index.html": "32e271b8c02970b5fc3d0d64db89cc70127b4a0fce91709d459da113422bd7c5",
-  "a/server-domain-free-conditions/index.html": "0d6d25511aa3af0ff49e997da6ff0ea1a8c68865dfb3d6254bfe27940fbc5579",
-  "a/server-total-cost-3y/index.html": "3fe2649777acc6480e573ac59deddd26351cbb7d4d314c996ad1bdb8728b0ea4",
+  "a/server-contract-renewal/index.html": "b6d70c48cee270e0bff5402e8fcc50a568806baf674e9f97d271f81d497d519f",
+  "a/server-domain-free-conditions/index.html": "b0e47d83f5bd61fa069f4cf5ddc5255613e8adb74219fd9adf87d09e74333417",
+  "a/server-total-cost-3y/index.html": "169d38dcdb1e7234a16baa4139fe53a2f5db24a6fcc10c77d4894d2addf25ace",
   "about/index.html": "578b52d8c40b21ebfc5557186354eb4b4e3b307675b97baaedd1072534e8219d",
   "ad-policy/index.html": "9febc0cce074c123bd0223dfb2e4690767ea7985d73659aef8c7e39429bf0271",
   "assets/config.js": "83a0a0b18e44f121c9eb0a5014145125592c62795b6a0b350c79747f7e8fc1f3",
-  "assets/prices.json": "e4309837ca454ca226a9c4df96b7c0c3c49fc8b834c488d257a47b79f9f41c9b",
+  "assets/prices.json": "83bf72afa852791a15aa555b6cee7608d00700998130bc0bd92fc89ce1a6f4af",
   "assets/style.css": "e8b37263e2147529ab59fd2c755121553f582165ba542e217b79142cc5351ef2",
   "assets/t.js": "053c839896f239f36a0a66fe93b20a6c2225b04c2b76834563dc315acfc5bce5",
   "assets/tools/total-cost.js": "9132c552e7b01a91f3ad1bcb5c3611d409a676e88ca45baf32c2ca7f48829f34",
@@ -379,7 +379,7 @@
   "privacy/index.html": "6aa151965167d7f38348eb15cffa57e07090a37a333cb45547d3896f3066476b",
   "robots.txt": "192d198a2e7b50db836d629ee92d06f9ee61ad9d18945ccf70461a37fe8b0155",
   "sitemap.xml": "82981dd275eb07f7c916f2d1e2ffecaf3fb43b9aa57b45478c248db47580fc0c",
-  "tools/total-cost/index.html": "db3475c8dbdc7e18db86a02f82b96016ef2131347f4bcfd15783fb2df29abbb0"
+  "tools/total-cost/index.html": "8f990d77818ec4a83249c8c0b04ee27a922960b0037ee4b016aebfccc6de8d7e"
  },
  "prices": {
   "current": [
@@ -389,7 +389,7 @@
    "xserver-std-36"
   ],
   "hidden": [],
-  "next_expiry": "2026-12-27"
+  "next_expiry": "2026-12-28"
  },
  "schema": "affiliate-desk-build/1",
  "site_id": "server",
