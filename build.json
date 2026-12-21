@@ -915,7 +915,7 @@
   }
  },
  "base_url": "https://yanagi-uchi.github.io/server-cost-notes",
- "build_id": "3154e8bd411dbd1f",
+ "build_id": "7e56830a1aea9587",
  "env": "PUBLIC",
  "files": {
   ".nojekyll": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
@@ -939,7 +939,7 @@
   "privacy/index.html": "6aa151965167d7f38348eb15cffa57e07090a37a333cb45547d3896f3066476b",
   "robots.txt": "192d198a2e7b50db836d629ee92d06f9ee61ad9d18945ccf70461a37fe8b0155",
   "sitemap.xml": "2baa73fac4bffffe6e0f6cb3827c023496e7ec90d7b553eaa6da0317b2a631eb",
-  "tools/total-cost/index.html": "365ca4193a67619c51ec4ae38b4a85fd939079da6f412044cf634720fca00342"
+  "tools/total-cost/index.html": "aa3bf37caacb69fd04da2dcc6864d33001702b3fb5d4d7474c2badb8217bb76f"
  },
  "prices": {
   "current": [
