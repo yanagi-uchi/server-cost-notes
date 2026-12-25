@@ -1066,23 +1066,23 @@
   }
  },
  "base_url": "https://yanagi-uchi.github.io/server-cost-notes",
- "build_id": "50e83164ef089fc2",
+ "build_id": "9418779fb6a052b1",
  "env": "PUBLIC",
  "files": {
   ".nojekyll": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
   "404.html": "431859b345febfe45986c63d7e25d519be9ac57f83f17e06d417f0a98a78ff7b",
-  "a/custom-domain-server-compare-count-ssl-wait/index.html": "17763dcd067d2faeecde80d1fc66c68a169e90662cde1ab7e3bf3390bc334807",
+  "a/custom-domain-server-compare-count-ssl-wait/index.html": "2df25d60d326f253b33b9828c2579f790973765e5cb3e2ac8ee5d33a7621ecc8",
   "a/minecraft-server-memory-contract-compare/index.html": "2678124c759fa71229324f0bed1562742e0fafc1d3e61d0d2168eb7d5627f820",
-  "a/server-compare-specs-trial-backup/index.html": "c8e23d9c07349b3ee4c2e00284acee3520c53b9e7c3b24644c7a01919d2c4d9c",
-  "a/server-contract-renewal/index.html": "8b5a6848283438bee3f9f79a1d83ed98c64b1df6a817a6f398d64896ab16242f",
-  "a/server-domain-free-conditions/index.html": "b09ef528a6a06df434cad0955d4da6b27aa0a4595edb7c5a4a5ca1e43059b7c6",
-  "a/server-total-cost-3y/index.html": "40fe8778d38f70ff42753fbb60debcfed1bdca00e2a888d7b834634c78a9973f",
-  "a/vps-vs-shared-server-compare-disk-backup-sla/index.html": "67317d491c76410df92e1d4a595d206229070ee9960076f8b56846abdcb93630",
+  "a/server-compare-specs-trial-backup/index.html": "9044035fe08050ed9090549c766fe4c9c0818d18563b9f2efd5b03183f31e0a4",
+  "a/server-contract-renewal/index.html": "f0c54d129484a7b3426561adf92bb18e96d2bfa7e06691cef1472f134de6f3fa",
+  "a/server-domain-free-conditions/index.html": "77ed4eb281e2fac746a151180cc36235745453a02415b4a04e8e5fa484b5ae57",
+  "a/server-total-cost-3y/index.html": "ecad4e2d6904638b5b8a824b1d62927b1c1ee65cad02e16bd15117b7c05a3b8a",
+  "a/vps-vs-shared-server-compare-disk-backup-sla/index.html": "36f171402860bbd905ecf2f7ba22205bd8e12b7b858fc0abe52a36d80a409cf2",
   "a/windows-vps-compare-rds-sqlserver-contract/index.html": "5269089113954fda31356755a333074819cbb97537eeac4e2ce0768e68f9d1fb",
   "about/index.html": "578b52d8c40b21ebfc5557186354eb4b4e3b307675b97baaedd1072534e8219d",
   "ad-policy/index.html": "aeaadf82c20dd5902833144f437349fe8f4403e42b81a3a63a97e25edd0510fb",
   "assets/config.js": "83a0a0b18e44f121c9eb0a5014145125592c62795b6a0b350c79747f7e8fc1f3",
-  "assets/prices.json": "554bc26347c4b51d81f97580060e955bbdc1a3e2de235433bf84d7e11bdcbf18",
+  "assets/prices.json": "b1d848fef535633f97f9d14353bb25a2cefd1a588a60c804521903a014756406",
   "assets/style.css": "431cd9a4564136e8d0da37fe52adc8bff4a559962ce2d01ffd60acf7bbe6febb",
   "assets/t.js": "2cf7ddddf05497e274f9d72746a5d9bd7f270ca47dc372079890c0b0c092e901",
   "assets/tools/total-cost.js": "e522e9c45769fc712a25579587303a911129c2c6dc37747545928d90531e62fa",
@@ -1091,7 +1091,7 @@
   "privacy/index.html": "6aa151965167d7f38348eb15cffa57e07090a37a333cb45547d3896f3066476b",
   "robots.txt": "192d198a2e7b50db836d629ee92d06f9ee61ad9d18945ccf70461a37fe8b0155",
   "sitemap.xml": "a2fa9a9476f23580b40564edd3604c2c5e8bb6e00191c9644d01d01552a1fe8b",
-  "tools/total-cost/index.html": "b0d5b48bf300062d0273227e8af6154c0cb46faa5f5f138d36de1a0ab41eea6e"
+  "tools/total-cost/index.html": "8ebde14c2bdcfb9c13a9e9bf794acd18a89782c07047efabed8d3a1bffb3fc8a"
  },
  "prices": {
   "current": [
@@ -1101,7 +1101,7 @@
    "xserver-std-36"
   ],
   "hidden": [],
-  "next_expiry": "2027-01-08"
+  "next_expiry": "2027-01-09"
  },
  "schema": "affiliate-desk-build/1",
  "site_id": "server",
