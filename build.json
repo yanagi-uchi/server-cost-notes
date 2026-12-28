@@ -1141,24 +1141,24 @@
   }
  },
  "base_url": "https://yanagi-uchi.github.io/server-cost-notes",
- "build_id": "ac09d51d3564e274",
+ "build_id": "a2c61d9bf19105b9",
  "env": "PUBLIC",
  "files": {
   ".nojekyll": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
   "404.html": "431859b345febfe45986c63d7e25d519be9ac57f83f17e06d417f0a98a78ff7b",
-  "a/custom-domain-server-compare-count-ssl-wait/index.html": "793f7cbb910df84abc1f2b03f0e979515d4bf7dd3e473586f075d9d7c70b04d4",
+  "a/custom-domain-server-compare-count-ssl-wait/index.html": "e41e7b68bc53cd75d67fb00d501c6b90be8d331f11f76986617a9bb928ff15c4",
   "a/minecraft-server-memory-contract-compare/index.html": "2678124c759fa71229324f0bed1562742e0fafc1d3e61d0d2168eb7d5627f820",
-  "a/server-compare-specs-trial-backup/index.html": "169e776866ad387eb13bbb1e0488e4dd846ad0c599492f57ca44612f4b561ec8",
-  "a/server-contract-renewal/index.html": "0733ba8219c0985a51c1539b091b793ed96437a6cff5cbd9be4422916d39c73f",
-  "a/server-domain-free-conditions/index.html": "9e46d6ef5cb976d1e227985ddbfe41d0952f93ecd041f22b0267cf31089be0bf",
-  "a/server-total-cost-3y/index.html": "feedff671018cea45d5951bbddd3977aaa39565d0c13821b192ea6ea1cfee0c4",
-  "a/server-total-cost-5terms/index.html": "1cdd6b628af29456fbd24673093d9f5992c9a19680aa3f8d72fa460cb52bf1d3",
-  "a/vps-vs-shared-server-compare-disk-backup-sla/index.html": "beb1443397bff9827f0075c19c1a112bdca2bcb24f912cefa9bf82fa43d52354",
+  "a/server-compare-specs-trial-backup/index.html": "d4a8ebc0b3469598cedd695f19ca2c1fde9014ebcad55a39e1f6ebbee6dfaa58",
+  "a/server-contract-renewal/index.html": "89012cf6508964a2f2998b6568fafa82f5f449d77485a2c02a708814e2c15d0d",
+  "a/server-domain-free-conditions/index.html": "62d4597876afa4da483ec0b05b2ebd93ed42d0f2f85f6cf06041ef9b19079da1",
+  "a/server-total-cost-3y/index.html": "1717db2d406e18beef1925d389b681a8e9ce863dc4963191b55c184eecb358b3",
+  "a/server-total-cost-5terms/index.html": "cdb6e8206aedab595d02d53b4f617d79aaac3a2e1dbcc42396f253f3b7f0e84e",
+  "a/vps-vs-shared-server-compare-disk-backup-sla/index.html": "e99b781f185ce79f12d6b4af2ee6fd2d5cca53cc5ce825e30b2c950479fac2e4",
   "a/windows-vps-compare-rds-sqlserver-contract/index.html": "5269089113954fda31356755a333074819cbb97537eeac4e2ce0768e68f9d1fb",
   "about/index.html": "578b52d8c40b21ebfc5557186354eb4b4e3b307675b97baaedd1072534e8219d",
   "ad-policy/index.html": "aeaadf82c20dd5902833144f437349fe8f4403e42b81a3a63a97e25edd0510fb",
   "assets/config.js": "83a0a0b18e44f121c9eb0a5014145125592c62795b6a0b350c79747f7e8fc1f3",
-  "assets/prices.json": "f90b251d987e2ff107ccd1e3623b6c2a3d4619e75213586631f6797ddc356884",
+  "assets/prices.json": "6d8b799b8b80f2d69c21fb4e15d6197a58e4d31765ab56053153fef6f9ddc7b7",
   "assets/style.css": "431cd9a4564136e8d0da37fe52adc8bff4a559962ce2d01ffd60acf7bbe6febb",
   "assets/t.js": "2cf7ddddf05497e274f9d72746a5d9bd7f270ca47dc372079890c0b0c092e901",
   "assets/tools/total-cost.js": "e522e9c45769fc712a25579587303a911129c2c6dc37747545928d90531e62fa",
@@ -1167,7 +1167,7 @@
   "privacy/index.html": "6aa151965167d7f38348eb15cffa57e07090a37a333cb45547d3896f3066476b",
   "robots.txt": "192d198a2e7b50db836d629ee92d06f9ee61ad9d18945ccf70461a37fe8b0155",
   "sitemap.xml": "616b8c4c9245d85d06fa963a1a2c2483fbbf7c973ccb24ba06c4180c02fc0ce2",
-  "tools/total-cost/index.html": "51bf37f10ff4682a2b60a7daaf1cabaca2b4def61c48a2ffaefe75b84064955f"
+  "tools/total-cost/index.html": "6878d4954b03fd912666e189ad553023f2712f88ace165fd46bcb07e2bf795b5"
  },
  "prices": {
   "current": [
@@ -1177,7 +1177,7 @@
    "xserver-std-36"
   ],
   "hidden": [],
-  "next_expiry": "2027-01-11"
+  "next_expiry": "2027-01-12"
  },
  "schema": "affiliate-desk-build/1",
  "site_id": "server",
