@@ -1221,10 +1221,88 @@
     "conoha-agreement"
    ],
    "url_path": "a/server-cost-by-months-used/"
+  },
+  "server-011": {
+   "cited": [
+    "xserver-price",
+    "conoha-wing-pricing",
+    "xserver-price",
+    "conoha-wing-pricing",
+    "xserver-price",
+    "conoha-wing-pricing",
+    "xserver-price",
+    "conoha-wing-pricing",
+    "xserver-faq-cancel-what",
+    "conoha-wing-pricing",
+    "xserver-faq-cancel-what",
+    "conoha-agreement",
+    "xserver-faq-cancel-fee",
+    "xserver-manual-autopay",
+    "conoha-support-wingpackupdate",
+    "xserver-price",
+    "xserver-rule",
+    "conoha-wing-pricing",
+    "xserver-price",
+    "xserver-rule",
+    "xserver-rule",
+    "conoha-agreement",
+    "xserver-manual-autopay",
+    "conoha-support-wingpackupdate",
+    "xserver-manual-autopay",
+    "conoha-support-wingpackupdate",
+    "conoha-support-wingpackupdate",
+    "xserver-manual-present-domain",
+    "xserver-manual-present-domain",
+    "conoha-wing-pricing",
+    "conoha-wing-pricing",
+    "xserver-price",
+    "conoha-wing-pricing",
+    "xserver-price",
+    "conoha-wing-pricing",
+    "xserver-faq-cancel-fee",
+    "xserver-faq-cancel-what",
+    "xserver-manual-autopay",
+    "xserver-rule",
+    "xserver-manual-present-domain",
+    "conoha-support-wingpackupdate",
+    "conoha-agreement"
+   ],
+   "links": [],
+   "offers": [
+    [
+     "xserver",
+     "NONE"
+    ],
+    [
+     "conoha-wing",
+     "NONE"
+    ],
+    [
+     "xserver",
+     "NONE"
+    ],
+    [
+     "conoha-wing",
+     "NONE"
+    ]
+   ],
+   "path": "a/server-first-payment-in-months/index.html",
+   "sources": [
+    "xserver-price",
+    "conoha-wing-pricing",
+    "xserver-faq-cancel-fee",
+    "xserver-faq-cancel-what",
+    "xserver-manual-autopay",
+    "xserver-rule",
+    "xserver-manual-present-domain",
+    "conoha-support-wingpackupdate",
+    "conoha-agreement"
+   ],
+   "url_path": "a/server-first-payment-in-months/"
   }
  },
  "base_url": "https://yanagi-uchi.github.io/server-cost-notes",
- "build_id": "3a39660599f8f3f6",
+ "build_id": "d6bd45f9790905c2",
  "env": "PUBLIC",
  "files": {
   ".nojekyll": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
@@ -1232,11 +1310,12 @@
   "a/custom-domain-server-compare-count-ssl-wait/index.html": "1f736bcd416043a873a256c0d156f2fdc11ab410de29ae087384482adaeee647",
   "a/minecraft-server-memory-contract-compare/index.html": "2678124c759fa71229324f0bed1562742e0fafc1d3e61d0d2168eb7d5627f820",
   "a/server-compare-specs-trial-backup/index.html": "0325313c579740a74d914e9146940b8855d070dcd24a0c88142d682febd75a53",
-  "a/server-contract-renewal/index.html": "5df06485be7bd8a8e142a113fb405f032a8f4b9b442eaeb45a3785a4711c98c7",
-  "a/server-cost-by-months-used/index.html": "449ef64a8215e610e87f3ac949df74f0ac520c31008b5d0bbeafedab8bd96ccf",
+  "a/server-contract-renewal/index.html": "b727b90ffdf1baca6cdc8498c5e5bb8510d666d702d8444ad75a0ab9898e804a",
+  "a/server-cost-by-months-used/index.html": "b755118df3ccb600b396b0005a1a089de0d5f4092034168dac6f00bf18cbd390",
   "a/server-domain-free-conditions/index.html": "f1f3c2757e34bfc05f8a519aab1201b47b1691c0b881778fb8ee0bf3ae62d6de",
-  "a/server-total-cost-3y/index.html": "8d104e0b0e9515a2bb8de22284f73a3937e51e4bd62ae4bd7deb5f9d449cc679",
-  "a/server-total-cost-5terms/index.html": "889e2113254bfd23286250914b24d14c3a521a428b3767712e2a5e669c6973be",
+  "a/server-first-payment-in-months/index.html": "34a513b89120de324d34ee9f8cf1d9dac793035f9cf72a7aa9f0a41a5039ed80",
+  "a/server-total-cost-3y/index.html": "942cc33bcc52dbb9bbbf141ee6bd35ad94672499c3f687635e0c82cfd8902f4a",
+  "a/server-total-cost-5terms/index.html": "a2872586d27b24fdcac7a5522508e200d3ded870f1644b1e7c7ff1438f103ea0",
   "a/vps-vs-shared-server-compare-disk-backup-sla/index.html": "2c9bf9428c69dfddebb7b02a2efd85e3e9b1c651151c9d27fdb443de3c201c91",
   "a/windows-vps-compare-rds-sqlserver-contract/index.html": "5269089113954fda31356755a333074819cbb97537eeac4e2ce0768e68f9d1fb",
   "about/index.html": "578b52d8c40b21ebfc5557186354eb4b4e3b307675b97baaedd1072534e8219d",
@@ -1246,12 +1325,12 @@
   "assets/style.css": "431cd9a4564136e8d0da37fe52adc8bff4a559962ce2d01ffd60acf7bbe6febb",
   "assets/t.js": "2cf7ddddf05497e274f9d72746a5d9bd7f270ca47dc372079890c0b0c092e901",
   "assets/tools/total-cost.js": "e522e9c45769fc712a25579587303a911129c2c6dc37747545928d90531e62fa",
-  "changelog/index.html": "f4fdfdfc349551d4331222c551ba736a8eb2ea418ace88dfe8688cbfd5e4fab4",
-  "index.html": "eea41c61b38ed116182e1552e2186326a2eea645c9317c857167397892a8f38d",
+  "changelog/index.html": "44a5f94fdb426837e0417a8db8618c6c181f7e0110d1d9f180484fbfd1f5fb3c",
+  "index.html": "9aa51b37a8ab07ff25d24274179c65882cddcab591e2e834a26a87250bf1422c",
   "privacy/index.html": "6aa151965167d7f38348eb15cffa57e07090a37a333cb45547d3896f3066476b",
   "robots.txt": "192d198a2e7b50db836d629ee92d06f9ee61ad9d18945ccf70461a37fe8b0155",
-  "sitemap.xml": "91c05f072d3a0d8fb04ddd3ac2d8f19217ff1cd7284683f080122c3735756e35",
-  "tools/total-cost/index.html": "b2683f461ca4a40674c782843ba302e28fbe32498e28fb5770c85b022a2bd49d"
+  "sitemap.xml": "a3eb3a7056b658fc1c03295c72b11f342bd944be7057cc2c186f541fb134d72a",
+  "tools/total-cost/index.html": "bc052028c47fc6cc6020eaada8ba5b37c803db905a4420b2303dfee894c24997"
  },
  "prices": {
   "current": [
