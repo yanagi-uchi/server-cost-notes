@@ -1302,26 +1302,26 @@
   }
  },
  "base_url": "https://yanagi-uchi.github.io/server-cost-notes",
- "build_id": "d6bd45f9790905c2",
+ "build_id": "9940a1d730ecdbc0",
  "env": "PUBLIC",
  "files": {
   ".nojekyll": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
   "404.html": "431859b345febfe45986c63d7e25d519be9ac57f83f17e06d417f0a98a78ff7b",
-  "a/custom-domain-server-compare-count-ssl-wait/index.html": "1f736bcd416043a873a256c0d156f2fdc11ab410de29ae087384482adaeee647",
+  "a/custom-domain-server-compare-count-ssl-wait/index.html": "4e6dbe0570efb195fefb01c76ab8450bcbeb29d7e5e97be3771d1f0f6c084c90",
   "a/minecraft-server-memory-contract-compare/index.html": "2678124c759fa71229324f0bed1562742e0fafc1d3e61d0d2168eb7d5627f820",
-  "a/server-compare-specs-trial-backup/index.html": "0325313c579740a74d914e9146940b8855d070dcd24a0c88142d682febd75a53",
-  "a/server-contract-renewal/index.html": "b727b90ffdf1baca6cdc8498c5e5bb8510d666d702d8444ad75a0ab9898e804a",
-  "a/server-cost-by-months-used/index.html": "b755118df3ccb600b396b0005a1a089de0d5f4092034168dac6f00bf18cbd390",
-  "a/server-domain-free-conditions/index.html": "f1f3c2757e34bfc05f8a519aab1201b47b1691c0b881778fb8ee0bf3ae62d6de",
-  "a/server-first-payment-in-months/index.html": "34a513b89120de324d34ee9f8cf1d9dac793035f9cf72a7aa9f0a41a5039ed80",
-  "a/server-total-cost-3y/index.html": "942cc33bcc52dbb9bbbf141ee6bd35ad94672499c3f687635e0c82cfd8902f4a",
-  "a/server-total-cost-5terms/index.html": "a2872586d27b24fdcac7a5522508e200d3ded870f1644b1e7c7ff1438f103ea0",
-  "a/vps-vs-shared-server-compare-disk-backup-sla/index.html": "2c9bf9428c69dfddebb7b02a2efd85e3e9b1c651151c9d27fdb443de3c201c91",
+  "a/server-compare-specs-trial-backup/index.html": "3c4f3ea3145ae500830e8b46df143eaee78f165c42cd0a3f2988b0ec33014329",
+  "a/server-contract-renewal/index.html": "a481e17323fe2f8b9737f3bebae49e3d208b5cde53d1938fe27dcac5dd684b61",
+  "a/server-cost-by-months-used/index.html": "0e3e3e35221cc0d13b3188084ab02bc27bff95e3051ea1e59f5dc5356dc7744f",
+  "a/server-domain-free-conditions/index.html": "4450ee621be32d36cc9be199ef72e3a211ee791d76a45a11705c570086a30081",
+  "a/server-first-payment-in-months/index.html": "454b4b27aba37f31eaf9185bf78c78c3813f60256e26155a1a2a437b48eb498f",
+  "a/server-total-cost-3y/index.html": "333e489ad80d475a44a4a22044a794fc37500b044cc183316e220d028de48edc",
+  "a/server-total-cost-5terms/index.html": "0d9ac2634323bec9e46fdec85587a2dabe64efdd1ae9340b7c38b84b6b538020",
+  "a/vps-vs-shared-server-compare-disk-backup-sla/index.html": "a5c5874ad684c18c037866171a3c12d4b3c9c47bada8db9ccae4c94ee7c22af0",
   "a/windows-vps-compare-rds-sqlserver-contract/index.html": "5269089113954fda31356755a333074819cbb97537eeac4e2ce0768e68f9d1fb",
   "about/index.html": "578b52d8c40b21ebfc5557186354eb4b4e3b307675b97baaedd1072534e8219d",
   "ad-policy/index.html": "aeaadf82c20dd5902833144f437349fe8f4403e42b81a3a63a97e25edd0510fb",
   "assets/config.js": "83a0a0b18e44f121c9eb0a5014145125592c62795b6a0b350c79747f7e8fc1f3",
-  "assets/prices.json": "e304feeb57fdb1217db30f9b3c95b83ae61b9f6d1726f20c8c2fd981b2e53241",
+  "assets/prices.json": "707b23727f906205df903fd7688d70a5e825f43cba266b5dd0eb3a505755e9e2",
   "assets/style.css": "431cd9a4564136e8d0da37fe52adc8bff4a559962ce2d01ffd60acf7bbe6febb",
   "assets/t.js": "2cf7ddddf05497e274f9d72746a5d9bd7f270ca47dc372079890c0b0c092e901",
   "assets/tools/total-cost.js": "e522e9c45769fc712a25579587303a911129c2c6dc37747545928d90531e62fa",
@@ -1330,7 +1330,7 @@
   "privacy/index.html": "6aa151965167d7f38348eb15cffa57e07090a37a333cb45547d3896f3066476b",
   "robots.txt": "192d198a2e7b50db836d629ee92d06f9ee61ad9d18945ccf70461a37fe8b0155",
   "sitemap.xml": "a3eb3a7056b658fc1c03295c72b11f342bd944be7057cc2c186f541fb134d72a",
-  "tools/total-cost/index.html": "bc052028c47fc6cc6020eaada8ba5b37c803db905a4420b2303dfee894c24997"
+  "tools/total-cost/index.html": "6974f56b02da9998e60993b97c12d0b947c3ae276f274fa9bfa7c7e266ac42db"
  },
  "prices": {
   "current": [
@@ -1340,7 +1340,7 @@
    "xserver-std-36"
   ],
   "hidden": [],
-  "next_expiry": "2027-01-14"
+  "next_expiry": "2027-01-15"
  },
  "schema": "affiliate-desk-build/1",
  "site_id": "server",
